@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="es-MX">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="./vendor/normalize.css" />
+  <link rel="stylesheet" href="./page/index.css" />
+  <link rel="shortcut icon" href="./logo.ico" type="image/x-icon" />
+</head>
+
+<body>
+  <div class="page">
+    <header class="header" id="up">
+      <nav class="nav">
+        <img class="nav__logo" src="./images/Logo.png" alt="" />
+        <ul class="nav__links">
+          <li class="nav__item">
+            <a href="#me" class="nav__link">Acerca de mí</a>
+          </li>
+          <li class="nav__item">
+            <a href="#projects" class="nav__link">Proyectos</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+      <h1 class="header__title">
+        <span>F</span><span>e</span><span>r</span><span>n</span><span>a</span><span>n</span><span>d</span><span>o</span>
+        <span> </span>
+        <span>O</span><span>r</span><span>o</span><span>z</span><span>c</span><span>o</span>
+        <span> </span>
+        <span>R</span><span>o</span><span>d</span><span>r</span><span>í</span><span>g</span><span>u</span><span>e</span><span>z</span>
+        <span> </span>
+        <span>-</span>
+        <span> </span>
+        <span>W</span><span>e</span><span>b</span>
+        <span> </span>
+        <span>D</span><span>e</span><span>v</span><span>e</span><span>l</span><span>o</span><span>p</span><span>e</span><span>r</span>
+      </h1>
+      <h2 class="header__subtitle">Portafolio de Evidencias</h2>
+      <a href="#projects" class="header__link">Ver Proyectos</a>
+    </header>
+    <main class="content">
+      <section class="me" id="me">
+        <div class="me__text-content">
+          <h2 class="me__title">Sobre mí</h2>
+          <p class="me__paragraph">
+            Soy <span>Fernando Orozco Rodríguez</span>, desarrollador web
+            junior y arquitecto de flujos digitales. Me apasiona crear
+            interfaces claras y funcionales, optimizar procesos y dar vida a
+            ideas que se conviertan en soluciones prácticas.<br /><br />
+            Mi formación en sistemas computacionales y mi experiencia en
+            automatización me han permitido desarrollar una visión analítica y
+            creativa al mismo tiempo. Más allá del código, me motiva el
+            equilibrio entre mi vida profesional y personal.<br /><br />
+            Soy esposo y padre de dos hijas, lo que me inspira a trabajar con
+            compromiso y a valorar la importancia de construir proyectos que
+            generen impacto positivo y duradero.<br /><br />
+            Mi objetivo es seguir creciendo como profesional capaz de aportar
+            innovación, eficiencia y diseño responsable en cada proyecto.
+            Disfruto aprender nuevas tecnologías, colaborar en equipos ágiles
+            y enfrentar retos que me permitan mejorar tanto como desarrollador
+            como persona.
+          </p>
+        </div>
+        <div class="me__image-content">
+          <img src="./images/Foto_Perfil.jpg" alt="Foto de mi familia" />
+        </div>
+      </section>
+      <section class="projects" id="projects">
+        <h2 class="projects__title">Mis proyectos</h2>
+        <div class="projects__container">
+          <h3 class="projects__title">Proyecto: Al rededor de EE.UU.</h3>
+          <p class="projects__paragraph">1. Descripción general
+            Esta es una página web responsiva e interactiva que simula una red social de exploración de lugares
+            naturales en los EE.UU. El proyecto incluye:
+            Un encabezado con un logo.
+            Un perfil de usuario con nombre, foto y botón de edición que abre un popup.
+            Una galería de imágenes tipo “cards” con nombres de lugares naturales.
+            Un pie de página con derechos de autor.
+            Archivos enlazados: index.css para estilos y index.js para interactividad.<br><br>
+            2. Conocimientos aplicados
+            Diseño responsivo con Flexbox y Grid.
+            Manipulación del DOM y eventos en JavaScript ES6+.
+            Control de ventanas emergentes (popups) con apertura, cierre y validación.
+            Gestión de estados de UI como activación/desactivación de botones.
+            Validación de formularios con el objeto ValidityState y visualización de errores.
+            Limpieza de listeners para evitar fugas de memoria.
+            Accesibilidad mejorada con mensajes de error y control de foco.
+            Uso de Programación Orientada a Objetos (POO) con clases Card, FormValidator, Popup, PopupWithForm,
+            PopupWithImage, Section, UserInfo y PopupWithConfirmation.<br><br>
+            3. Funcionalidades interactivas
+            Los usuarios pueden añadir nuevas tarjetas, eliminarlas o dar "me gusta".
+            Al hacer clic en una imagen, se abre un popup ampliado con la foto y su título.
+            Los popups se pueden cerrar con el botón de cerrar, clic fuera del contenido o presionando la tecla Escape.
+            El scroll de la página se bloquea al abrir un popup y se restaura al cerrarlo, evitando saltos en el layout
+            gracias a la compensación del ancho de la barra de scroll.
+            El botón de guardar (popup__button) cambia dinámicamente a “Guardando…” mientras se envían datos al servidor
+            y vuelve a su estado original al finalizar.
+            Los inputs muestran mensajes de error personalizados solo después de que el usuario comienza a escribir.
+            En el modo "Agregar lugar", el campo de nombre tiene un maxlength de 40 y el campo de imagen requiere una
+            URL válida.
+            En el modo "Editar perfil", los campos vuelven a sus configuraciones originales (maxlength y type).
+            En el modo "Actualizar avatar", se valida que el enlace sea correcto y se guarda en el servidor,
+            manteniéndose al recargar la página.<br><br>
+            4. Validación de formularios
+            Implementación de enableValidation() con configuración personalizada.
+            Los errores se muestran en etiquetas <span> asociadas a cada input.
+              Se utiliza una clase .touched para mostrar errores solo tras interacción del usuario.
+              El botón de guardar se gestiona dinámicamente según la validez de los campos.
+              La función pública setEventListeners() activa la validación en cada formulario.<br><br>
+              5. Tecnologías y técnicas utilizadas
+              HTML5 con estructura semántica y atributos de accesibilidad (alt, lang, title, viewport).
+              CSS3 con metodología BEM y uso de normalize.css para estandarizar estilos.
+              JavaScript ES6+:
+              Clases Card, FormValidator, Popup, PopupWithForm, PopupWithImage, Section, UserInfo,
+              PopupWithConfirmation.
+              Validación universal de formularios.
+              Manipulación del DOM para renderizar tarjetas y popups.
+              Uso correcto de const y let.
+              Eliminación de duplicación de código mediante funciones reutilizables.</p><br><br>
+          <a href="https://ferni2309.github.io/web_project_around_es/" target="_blank">Ver aplicación</a>
+        </div>
+        <div class="projects__image-content">
+          <img src="./images/Captura-six_1.PNG" alt="Pagina con tarjetas de varias localidades" />
+          <img src="./images/Captura-six_2.PNG" alt="Popup para agregar una nueva tarjeta" /><img
+            src="./images/Captura-six_3.PNG" alt="Popup para editar perfil" />
+          <img src="./images/Captura-six_4.PNG" alt="Popup para editar foto de perfil" /><img
+            src="./images/Captura-six_5.PNG" alt="Imagen ampliada" />
+        </div>
+        <div class="projects__container">
+          <h2 class="projects__title">Proyecto: Tienda Web de Cafetería</h2>
+          <p class="projects__paragraph">
+            1. Descripción general
+            Esta es una página web estática y semántica que representa la cafetería “Cafetería d' ferny”. El proyecto
+            incluye:
+            Un encabezado con logo, navegación y título principal.
+            Una sección de recetas con videos incrustados de YouTube.
+            Un formulario de reservación con validación básica en HTML.
+            Un pie de página con enlaces a redes sociales y derechos de autor.
+            Archivos enlazados: index.css para estilos globales y hojas CSS modulares (header.css, nav.css, recipes.css,
+            reservation.css, form.css, footer.css, page.css) siguiendo metodología BEM.<br><br>
+            2. Conocimientos aplicados
+            HTML5 semántico: uso de etiquetas header, main, section, footer, atributos alt, lang, title, viewport.
+            CSS3 con BEM: modularización de estilos en bloques (header__title, nav__link, recipes__title, etc.).
+            Flexbox: aplicado en navegación, footer y disposición de videos.
+            Formularios HTML: validación nativa con required, type="email", type="number", min/max, datetime-local.
+            Tipografía web: integración de Google Fonts (Inter, Noto Serif).
+            Normalize.css: para estandarizar estilos entre navegadores.<br><br>
+            3. Funcionalidades interactivas
+            Navegación interna mediante enlaces ancla (#recipes, #reservation, #footer).
+            Videos incrustados de YouTube con controles nativos (allowfullscreen).
+            Formulario de reservación con campos obligatorios y validación automática del navegador.
+            Enlaces de redes sociales en el footer con íconos y efecto hover.<br><br>
+            4. Validación de formularios
+            Uso de atributos HTML (required, min, max, type) para validación básica.
+            Checkbox obligatorio para aceptar términos de uso.
+            Placeholders y mensajes de error gestionados por el navegador.<br><br>
+            5. Tecnologías y técnicas utilizadas
+            HTML5 con estructura semántica y metadatos (description, author, keywords).
+            CSS3 con metodología BEM, modularización en múltiples archivos y uso de @import.
+            Flexbox para disposición de elementos.
+            Normalize.css para consistencia visual.
+            Google Fonts para tipografía personalizada.
+            Imágenes SVG y PNG para logotipos, íconos y fondos decorativos.
+          </p>
+          <a href="https://ferni2309.github.io/web_project_coffeeshop/" target="_blank">Ver aplicación</a>
+        </div>
+        <div class="projects__image-content">
+          <img src="./images/Captura-five_1.PNG" alt="Pagina principal de una cafeteria">
+          <img src="./images/Captura-five_2.PNG"
+            alt="Sección de pagina de recetas con videos redireccionando a youtube">
+          <img src="./images/Captura-five_3.PNG" alt="Sección de pagina con un formulario de reservación">
+          <img src="./images/Captura-five_4.PNG" alt="Pie de pagina con iconos enlazados a paginas de contacto">
+        </div>
+        <div class="projects__container">
+          <h2 class="projects__title">Proyecto: Web de Galería de Arte</h2>
+          <p class="projects__paragraph">TripleTen Art Gallery es una página web estática y semántica que funciona como
+            una galería digital de arte y fotografía, diseñada para mostrar historias y paisajes de distintas ciudades
+            alrededor del mundo.
+            1. Descripción general
+            La aplicación presenta:
+            Un encabezado con logo, título principal y subtítulo que introduce el tema del viaje cultural.
+            Una sección introductoria con citas inspiradoras y un texto que invita a los usuarios a compartir sus
+            propias historias y obras.
+            Una galería de fotos organizada en un grid responsivo que muestra paisajes y escenas urbanas.
+            Una sección de lugares con bloques que combinan título, artistas, imágenes y descripciones detalladas de
+            ciudades como Cricieth (Gales), Berea (EE.UU.), Muramvya (Burundi) y Tecomán (México).
+            Un pie de página con derechos de autor.<br><br>
+            2. Conocimientos aplicados
+            HTML5 semántico: uso de etiquetas estructurales (header, main, section, footer) y atributos de accesibilidad
+            (alt, lang, title).
+            CSS3 con metodología BEM: modularización de estilos en archivos separados (header.css, intro.css,
+            photos.css, places.css, footer.css).
+            Diseño responsivo: uso de flexbox y grid para adaptar la disposición de elementos en distintos tamaños de
+            pantalla.
+            Tipografía personalizada: integración de fuentes externas mediante @import.
+            Normalize.css: estandarización de estilos entre navegadores.<br><br>
+            3. Funcionalidades interactivas
+            Navegación visual mediante secciones bien diferenciadas.
+            Galería de fotos con disposición en grid adaptable según el ancho de pantalla.
+            Efectos visuales en imágenes (hover con opacidad y gradientes).
+            Botones de acción con enlaces externos para “Comprar como NFT”.<br><br>
+            4. Validación y accesibilidad
+            Uso de atributos alt en todas las imágenes para mejorar accesibilidad.
+            Textos estructurados con jerarquía (h1, h2, h3) para facilitar lectura y SEO.
+            Botones y enlaces con estilos consistentes y estados hover para mejorar la experiencia del usuario.<br><br>
+            5. Tecnologías y técnicas utilizadas
+            HTML5 con estructura semántica y metadatos (description, author, keywords).
+            CSS3 con flexbox, grid, hover effects y modularización en bloques.
+            Normalize.css para consistencia visual.
+            Google Fonts para tipografía personalizada.
+            Imágenes PNG y JPG optimizadas para ilustrar paisajes y ciudades.
+          </p>
+          <a href="https://ferni2309.github.io/web_project_homeland/" target="_blank">Ver aplicación</a>
+        </div>
+        <div class="projects__image-content">
+          <img src="./images/Captura-four_1.PNG"
+            alt="Pagina principal que contiene texto y una imagen en blanco y negro con paisaje de una playa">
+          <img src="./images/Captura-four_2.PNG" alt="Una imagen a color con un paisaje de una playa">
+          <img src="./images/Captura-four_3.PNG" alt="Varias tarjetas con imagenes de diferentes lugares">
+          <img src="./images/Captura-four_5.PNG"
+            alt="Tarjeta con una imagen de un paisaje de playa con una descripción del lugar y un botón para comprar">
+        </div>
+        <div class="projects__container">
+          <h2 class="projects__title">Proyecto: Biblioteca Web</h2>
+          <p class="projects__paragraph">Biblioteca Triple Peaks es una página web estática y semántica que funciona
+            como sitio institucional de una biblioteca moderna, diseñada para informar, inspirar y atraer a nuevos
+            miembros.
+            1. Descripción general
+            La aplicación incluye:
+            Encabezado con navegación: un menú claro con enlaces a secciones clave (preferidos de lectores, eventos,
+            membresía y contactos).
+            Presentación principal: título de bienvenida, descripción de la biblioteca y una ilustración representativa
+            del interior.
+            Sección de libros preferidos: tarjetas con reseñas de obras destacadas en programación, metodologías ágiles,
+            inteligencia artificial y Python.
+            Eventos: un bloque informativo sobre conferencias y actividades, con detalles de fecha, lugar y descripción,
+            acompañado de imágenes y retratos de científicas reconocidas.
+            Membresía: pasos visuales y sencillos para convertirse en miembro de la biblioteca, con íconos y
+            descripciones claras.
+            Pie de página: información de contacto, horarios de apertura y enlaces a redes sociales.
+            2. Conocimientos aplicados<br><br>
+            HTML5 semántico: uso de etiquetas estructurales (header, main, section, footer) y atributos de accesibilidad
+            (alt, title).
+            CSS3 modular: estilos organizados en un solo archivo principal (style.css) con metodología BEM para mantener
+            consistencia.
+            Flexbox y Grid: disposición responsiva de tarjetas, columnas y bloques de contenido.
+            Tipografía y colores: diseño moderno con contraste entre secciones (fondos claros, oscuros y coloridos).
+            Normalize.css: estandarización de estilos entre navegadores.<br><br>
+            3. Funcionalidades interactivas
+            Navegación interna mediante enlaces ancla.
+            Tarjetas de libros con diseño uniforme y scroll interno para textos largos.
+            Sección de eventos con información detallada (fecha, lugar y descripción) acompañada de imágenes y retratos
+            posicionados con CSS absoluto para destacar a las científicas homenajeadas.
+            Botones y enlaces con estados hover que cambian color y mejoran la experiencia de usuario.
+            Proceso de membresía explicado paso a paso con íconos visuales que guían al usuario de manera clara.
+            Footer con enlaces a redes sociales y horarios de apertura, también con efectos hover para interacción más
+            dinámica.<br><br>
+            4. Accesibilidad y usabilidad
+            Imágenes con atributos alt descriptivos para mejorar accesibilidad.
+            Jerarquía clara de títulos (h1, h2, h3) que facilita la lectura y optimiza el SEO.
+            Contraste de colores entre secciones (ejemplo: fondo azul en membresía, fondo oscuro en footer) para
+            diferenciar bloques y mejorar la legibilidad.
+            Diseño modular y responsivo que asegura una experiencia consistente en distintos tamaños de
+            pantalla.<br><br>
+            5. Tecnologías utilizadas
+            HTML5 con estructura semántica y etiquetas accesibles.
+            CSS3 con flexbox, grid y efectos visuales (hover, posicionamiento absoluto).
+            Normalize.css para estandarizar estilos entre navegadores.
+            Imágenes SVG y PNG optimizadas para íconos y gráficos.
+          </p>
+          <a href="https://ferni2309.github.io/web_project_library_es/" target="_blank">Ver aplicación</a>
+        </div>
+        <div class="projects__image-content">
+          <img src="./images/Captura-three_1.PNG" alt="Pagina principal de la biblioteca">
+          <img src="./images/Captura-three_2.PNG" alt="Tarjetas con contenido de los libros preferidos de los lectores">
+          <img src="./images/Captura-three_3.PNG" alt="Pagina de eventos">
+          <img src="./images/Captura-three_4.PNG"
+            alt="Pagina de una serie de paso para convertirse en miembro de la biblioteca">
+        </div>
+        <div class="projects__container">
+          <h2 class="projects__title">Proyecto: Aprender a Aprender</h2>
+          <p class="projects__paragraph">Aprender a aprender es una página web educativa que reúne técnicas, historias y
+            recursos sobre cómo mejorar el proceso de aprendizaje. El sitio está diseñado con un enfoque visual
+            atractivo y modular, combinando secciones temáticas que guían al usuario desde la reflexión inicial hasta
+            estrategias prácticas y recursos externos.<br><br>
+            1. Descripción general
+            La aplicación incluye:
+            Encabezado principal con logo, título, subtítulo y una ilustración representativa.
+            Sección de descripción en formato de dos columnas que plantea el problema central de la educación
+            tradicional y la importancia de aprender a estudiar.
+            Bloque de técnicas de aprendizaje con tarjetas ilustradas que presentan cinco estrategias de Barbara Oakley.
+            Sección de videos TED incrustados para reforzar el contenido con charlas inspiradoras.
+            Historia de Barbara Oakley narrada en formato de dos columnas.
+            La técnica Feynman destacada con título, subtítulo y enlace.
+            Datos y cifras sobre el cerebro y el aprendizaje, organizados en una tabla visual.
+            Sección Khan con cita de Salman Khan y recomendación de su libro.
+            Principios de Josh Kaufman presentados en un bloque oscuro con tabla enumerada.
+            Recursos útiles con enlaces a sitios externos como TED-Ed, Medium, Dezeen y Goodreads.
+            Footer con logo, derechos de autor, enlaces institucionales y redes sociales.<br><br>
+            2. Conocimientos aplicados
+            HTML5 semántico: uso de etiquetas estructurales (header, main, section, footer) y atributos de accesibilidad
+            (alt).
+            CSS3 modular con BEM: estilos organizados en bloques (header.css, cards.css, feynman.css, etc.).
+            Flexbox y Grid: disposición responsiva en tarjetas, tablas y columnas.
+            Tipografía y color: contraste entre secciones claras y oscuras para diferenciar contenidos.
+            Normalize.css: estandarización de estilos entre navegadores.<br><br>
+            3. Funcionalidades interactivas
+            Navegación interna mediante enlaces ancla.
+            Tarjetas de técnicas de aprendizaje con diseño uniforme y disposición flexible.
+            Videos incrustados de YouTube con controles nativos y visualización responsiva.
+            Enlaces externos en recursos y libros con estados hover que cambian color y opacidad.
+            Footer con enlaces a redes sociales y secciones institucionales, también con efectos hover.<br><br>
+            4. Accesibilidad y usabilidad
+            Imágenes con atributos alt descriptivos para accesibilidad.
+            Jerarquía clara de títulos (h1, h2, h3) que facilita la lectura y mejora el SEO.
+            Contraste de colores en secciones clave (ejemplo: bloque oscuro en Kaufman, fondo claro en Khan).
+            Diseño modular y responsivo que asegura una experiencia consistente en distintos dispositivos.<br><br>
+            5. Tecnologías utilizadas
+            HTML5 con estructura semántica.
+            CSS3 con flexbox, grid y efectos visuales (hover, posicionamiento absoluto).
+            Normalize.css para consistencia entre navegadores.
+            Imágenes SVG y PNG optimizadas para íconos y gráficos.
+          </p>
+          <a href="#" target="_blank">Ver aplicación</a>
+        </div>
+        <div class="projects__image-content">
+          <img src="./images/Captura-two_1.PNG" alt="">
+          <img src="./images/Captura-two_2.PNG" alt="">
+          <img src="./images/Captura-two_3.PNG" alt="">
+          <img src="./images/Captura-two_4.PNG" alt="">
+          <img src="./images/Captura-two_5.PNG" alt="">
+        </div>
+        <div class="projects__container">
+          <h2 class="projects__title">Proyecto: Acerca de mí</h2>
+          <p class="projects__paragraph">
+            Este código HTML es una página sencilla titulada “Acerca de mí”, escrita en español, que organiza
+            información personal en diferentes secciones con un diseño tipo tarjetas.<br><br>
+            Estructura principal
+            Encabezado (header)
+            Contiene un título destacado: “ACERCA DE MI”.<br><br>
+            Sección de contenido (section)
+            Incluye varias tarjetas (div.card) con imágenes, títulos y descripciones. Cada tarjeta aborda un aspecto de
+            la vida del autor:
+            Pasatiempo: reuniones con amigos, ver películas con su esposa e hijas, viajar, programar, tocar guitarra o
+            ukelele, y jugar en laptop o Xbox.<br><br>
+            Amigos: aunque no es muy sociable, tiene seis amigos cercanos que comparte gustos y conoce desde hace mucho
+            tiempo.<br><br>
+            Familia: es el hijo mayor de tres hermanos, tiene dos hijas, una esposa, un perro y dos gatas. Se describe
+            con humor como “el más guapo, nalgón, barba de leñador”.<br><br>
+            Desarrollo: expresa su pasión por la tecnología y la programación, con el sueño de algún día ser CEO de una
+            empresa.<br><br>
+            Pie de página (footer)
+            Incluye un mensaje de autoría: “HECHO POR FERNANDO OROZCO EN DOS DIAS GRACIAS A TRIPLETEN”.
+          </p>
+          <a href="#" target="_blank">Ver aplicación</a>
+        </div>
+        <div class="projects__image-content">
+          <img src="./images/Captura-one_1.PNG" alt="">
+          <img src="./images/Captura-one_2.PNG" alt="">
+          <img src="./images/Captura-one_3.PNG" alt="">
+        </div>
+      </section>
+      <section class="tools">
+        <h2>FrameWorks y Lenguajes</h2>
+        <div class="tools__logos">
+            <div class="tools__frameworks-logo">
+              <img class="tools__img" src="https://github.com/user-attachments/assets/3afe139d-12b4-45d7-af43-c170461563eb" alt="logo HTML5">
+              <p class="tools__text">HTML5</p>
+            </div>
+            <div class="tools__frameworks-logo">
+              <img class="tools__img" src="https://github.com/user-attachments/assets/823f35f6-0cd9-44a4-acfa-8f3e687c1b9d" alt="logo CSS">
+              <p class="tools__text">CSS</p>
+            </div>
+            <div class="tools__frameworks-logo">
+              <img class="tools__img" src="https://github.com/user-attachments/assets/a86e44d1-c4a6-4297-b487-65e9594fbbb3" alt="logo JavaScript">
+              <p class="tools__text">JavaScript</p>
+            </div>
+            <div class="tools__frameworks-logo">
+              <img class="tools__img" src="https://github.com/user-attachments/assets/5e0ea6e3-1fb0-40a7-b0f3-e03cbd9c0471" alt="Logo React">
+              <p class="tools__text">React</p>
+            </div>
+            <div class="tools__frameworks-logo">
+              <img class="tools__img" src="https://github.com/user-attachments/assets/bcd4bf21-52f1-498b-8363-ebde88e88f4c" alt="Logo Node.js">
+              <p class="tools__text">Node.js</p>
+            </div>
+            <div class="tools__frameworks-logo">
+              <img class="tools__img" src="https://github.com/user-attachments/assets/94871ae8-7c1f-4cff-9168-0b4f2b2d405b" alt="Logo MongoDB">
+              <p class="tools__text">MongoDB</p>
+            </div>
+            <div class="tools__frameworks-logo">
+              <img class="tools__img" src="https://github.com/user-attachments/assets/f778ce5f-f3ef-4ff2-bd7d-e9edf7977539" alt="Logo Firebase">
+              <p class="tools__text">Firebase</p>
+            </div>
+            <div class="tools__frameworks-logo">
+              <img class="tools__img" src="https://github.com/user-attachments/assets/5b2a6798-48a4-4e93-a1a7-c077f84219c1" alt="Logo Figma">
+              <p class="tools__text">Figma</p>
+            </div>
+          </div>
+      </section>
+      <section id="contact" class="contact">
+        <h2 class="contact__title">Contacto</h2>
+        <p class="contact__paragraph">
+          Si deseas ponerte en contacto conmigo, ya sea para colaborar en un proyecto,
+          compartir ideas o simplemente saludar, estaré encantado de leerte.
+          Puedes escribirme directamente a mi correo electrónico:
+          <a href="mailto:fernando.orodriguez@hotmail.com" target="_blank">fernando.orodriguez@hotmail.com</a>
+          o enviarme un mensaje a través de mis redes sociales.
+        </p>
+        <p class="contact__paragraph">
+          ¡Espero tu mensaje y será un gusto responderte lo antes posible!
+        </p>
+      </section>
+      <footer class="footer" id="footer">
+        <div class="footer__content">
+          <img class="footer__logo" src="./logo.ico" alt="logo_coffeeshop_light" />
+          <div class="footer__social">
+            <h3 class="footer__social-heading">Redes Sociales</h3>
+            <ul class="footer__list">
+              <li class="footer__list-item">
+                <a href="https://github.com/ferni2309" class="footer__social-link" target="_blank"><img class="footer__social-icon"
+                    src="./images/github-icon-2.svg" alt="Github"/>Github</a>
+              </li>
+              <li class="footer__list-item">
+                <a href="https://www.linkedin.com/in/fernando-orozco-rodr%C3%ADguez-web-developer/" class="footer__social-link" target="_blank"><img class="footer__social-icon"
+                    src="./images/linkedin.png" alt="Linkedin" />Linkedin</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer__copyright">&copy; 2026 Fernando Orozco Rodríguez</p>
+      </footer>
+      <a href="#up" class="back__up">ʌ</a>
+    </main>
+  </div>
+  <script type="module" src="./page/index.js"></script>
+</body>
+
+</html>

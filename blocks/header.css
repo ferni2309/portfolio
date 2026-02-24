@@ -1,0 +1,58 @@
+.header {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  text-align: center;
+  background-image: url(../images/puscas-adryan-cD2GG_9lai8-unsplash.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+.header:not(:hover) .nav__logo {
+  opacity: 0;
+}
+
+.header__title{
+  margin-top: 100px;
+}
+
+.header__title span {
+  margin-top: 100px;
+  font-size: 50px;
+  display: inline-block;
+  transition: color 0.5s ease;
+  color: #fff;
+}
+
+.header__title span:hover {
+  transform: scale(2.1);
+  animation: colorWave 1s linear infinite;
+}
+
+@keyframes colorWave {
+  0% { color: #2563eb; }
+  25% { color: #4ade80; }
+  50% { color: #eb2525; }
+  75% { color: #facc15; }
+  100% { color: #ff6ec4; }
+}
+
+.header__subtitle{
+  font-size: 40px;
+  margin: 50px auto;
+  color: #fff;
+}
+
+.header__link{
+  font-size: 25px;
+  padding: 20px;
+  font-weight: bolder;
+  color: #fff;
+  text-decoration: none;
+  background-color: rgba(37, 235, 229, 0.6);
+}
+
+.header__link:hover {
+  box-shadow: 0px 0px 12px #fff;
+}

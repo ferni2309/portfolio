@@ -1,0 +1,87 @@
+.nav{
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+.nav--scrolled:hover {
+  background-color: black;
+}
+
+.nav__item{
+  display: flex;
+  align-items: center;
+}
+
+.nav__logo {
+  height: 100px;
+  width: 100px;
+  margin: 40px;
+  position: sticky;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+  background-color: #fff;
+  border-radius: 100%;
+}
+
+.nav__links {
+  display: flex;
+  list-style-type: none;
+  padding: 40px;
+  margin: 0;
+}
+
+.nav__link {
+  border: 2px solid transparent;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bolder;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  padding: 10px;
+}
+
+.nav__link:hover {
+  background-color: #25ebe599;
+  transform: scale(1.05);
+}
+
+.nav__logo {
+  display: inline-block;
+  border-radius: 50%;
+  transition: transform 0.3s ease, 1s ease;
+  background-color: white;
+  background-image: linear-gradient(45deg, #ffffff, #ffffff);
+  background-size: 200% 200%;
+}
+
+.nav__logo:hover {
+  transform: scale(1.1);
+  background-image: linear-gradient(
+    45deg,
+    #ff6ec4,
+    #7873f5,
+    #4ade80,
+    #facc15,
+    #f87171
+  );
+  animation: waveGlowDiagonal 4s ease infinite;
+  box-shadow: 0 0 12px #fff;
+}
+
+@keyframes waveGlowDiagonal {
+  0% {
+    background-position: 0% 100%;
+  }
+  50% {
+    background-position: 100% 0%;
+  }
+  100% {
+    background-position: 0% 100%;
+  }
+}

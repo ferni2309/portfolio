@@ -1,0 +1,29 @@
+.contact{
+  display: flex;
+  flex-direction: column;
+  min-height: 40vh;
+  color: #fff;
+  padding: 40px;
+}
+
+.contact__title{
+  padding: 20px;
+  background-color: #25ebe599;
+  border-radius: 8px;
+  font-size: 25px;
+  margin: 0;
+}
+
+.contact__paragraph{
+  font-size: 20px;
+  font-weight: bolder;
+  line-height: 1.5em;
+}
+
+.contact__paragraph a{
+  color: #fff;
+  background-color: rgba(221, 0, 255, 0.447);
+  text-decoration: none;
+  padding: 5px;
+  border-radius: 8px;
+}
